@@ -1,6 +1,6 @@
 # Does not support WKL!
 
-![aftermarket_keycult_tkl](https://i.imgur.com/Y1jk63E.png)
+![aftermarket_keycult_tkl](https://i.imgur.com/zWeDbBG.png)
 
 Firmware Source:
 https://github.com/qmk/qmk_firmware/keyboards/jubakuba/aftermarket_keycult_tkl
